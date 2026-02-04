@@ -1,0 +1,153 @@
+{
+  "theme_name": "Microsoft Copilot",
+  "description": "Official Microsoft Copilot brand design system colors and typography",
+  "slide_dimensions": {
+    "width_emu": 12192000,
+    "height_emu": 6858000,
+    "aspect_ratio": "16:9",
+    "width_inches": 13.333,
+    "height_inches": 7.5
+  },
+  "colors": {
+    "scheme": {
+      "dk1": "000000",
+      "lt1": "FFFFFF",
+      "dk2": "091F2C",
+      "lt2": "F4F3F5",
+      "accent1": "C5B4E3",
+      "accent2": "8661C5",
+      "accent3": "463668",
+      "accent4": "0078D4",
+      "accent5": "2A446F",
+      "accent6": "C03BC4",
+      "hlink": "0078D4",
+      "folHlink": "8661C5"
+    },
+    "gradients": {
+      "primary_border": {
+        "type": "linear",
+        "angle": 135,
+        "stops": [
+          { "position": 0, "color": "C03BC4" },
+          { "position": 100, "color": "0078D4" }
+        ]
+      },
+      "title_text": {
+        "type": "linear",
+        "angle": 0,
+        "stops": [
+          { "position": 0, "color": "3E76D4" },
+          { "position": 58, "color": "8661C5" },
+          { "position": 100, "color": "C73ECC" }
+        ]
+      },
+      "badge_pill": {
+        "type": "radial",
+        "direction": "bottom-right",
+        "stops": [
+          { "position": 0, "color": "C03BC4" },
+          { "position": 29, "color": "8661C5" },
+          { "position": 100, "color": "0078D4" }
+        ]
+      }
+    },
+    "semantic": {
+      "dark_background": "091F2C",
+      "light_background": "F4F3F5",
+      "card_background": "F2F2F2",
+      "text_dark": "000000",
+      "text_light": "FFFFFF",
+      "primary_purple": "8661C5",
+      "primary_blue": "0078D4",
+      "primary_magenta": "C03BC4"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "title": {
+        "primary": "Aptos Display",
+        "fallback": "Segoe UI Semibold"
+      },
+      "heading": {
+        "primary": "Segoe UI Semibold",
+        "fallback": "Segoe UI"
+      },
+      "body": {
+        "primary": "Segoe UI",
+        "fallback": "Arial"
+      }
+    },
+    "sizes": {
+      "slide_title": {
+        "size_pt": 36,
+        "weight": "bold"
+      },
+      "section_header": {
+        "size_pt": 24,
+        "weight": "semibold"
+      },
+      "body_text": {
+        "size_pt": 14,
+        "weight": "regular"
+      },
+      "caption": {
+        "size_pt": 12,
+        "weight": "regular"
+      },
+      "badge_label": {
+        "size_pt": 14,
+        "weight": "bold"
+      },
+      "large_stat": {
+        "size_pt": 48,
+        "weight": "bold"
+      }
+    },
+    "line_spacing": {
+      "body": "110%",
+      "tight_list": "90%"
+    }
+  },
+  "spacing": {
+    "margins": {
+      "minimum_inches": 0.5,
+      "preferred_inches": 0.55
+    },
+    "gaps": {
+      "between_elements_inches": 0.3,
+      "between_sections_inches": 0.5
+    },
+    "corner_radius": {
+      "card_percentage": 4,
+      "badge_percentage": 50,
+      "frame_percentage": 6
+    }
+  },
+  "components": {
+    "gradient_border_frame": {
+      "description": "Rounded rectangle with gradient stroke, no fill",
+      "stroke_width": 2,
+      "corner_radius_percent": 6,
+      "gradient": "primary_border"
+    },
+    "section_badge": {
+      "description": "Rounded pill with gradient fill and white text",
+      "corner_radius_percent": 50,
+      "gradient": "badge_pill",
+      "text_color": "FFFFFF",
+      "font": "Segoe UI Semibold",
+      "font_size": 14
+    },
+    "content_card": {
+      "description": "Light gray rounded rectangle for content areas",
+      "fill": "F2F2F2",
+      "corner_radius_percent": 4,
+      "internal_padding_inches": 0.3
+    },
+    "copilot_logo": {
+      "position": "top-left",
+      "size_inches": 0.4,
+      "margin_inches": 0.15
+    }
+  }
+}
